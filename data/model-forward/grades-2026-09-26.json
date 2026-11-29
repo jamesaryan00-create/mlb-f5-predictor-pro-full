@@ -1,7 +1,7 @@
 {
   "version": "model-forward-v3",
   "date": "2026-09-26",
-  "gradedAt": "2026-11-29T14:00:25.429Z",
+  "gradedAt": "2026-11-29T14:30:38.954Z",
   "results": [
     {
       "gamePk": 822678,
@@ -1649,17 +1649,8 @@
       "selectedTop9": false,
       "provenance": "verified",
       "trackedModel": "full-game",
-      "status": "graded",
-      "finalHome": 5,
-      "finalAway": 11,
-      "result": "AWAY",
-      "win": true,
-      "tie": false,
-      "f5Home": 3,
-      "f5Away": 5,
-      "f5Result": "AWAY",
-      "f5Win": false,
-      "f5Tie": false
+      "status": "pending",
+      "reason": "The operation was aborted due to timeout"
     },
     {
       "gamePk": 824543,
